@@ -1,6 +1,3 @@
-
-
-
 #ask for name
 name = input("Enter your name: ")
 website = input("Enter a website: ")
